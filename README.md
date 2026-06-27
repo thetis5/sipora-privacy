@@ -47,3 +47,55 @@ Bu politikayı güncelleyebiliriz. Önemli değişikliklerde uygulama içinde bi
 ## 8. İletişim
 
 Sorularınız için: **ahmetsametyilmaz53@gmail.com**
+
+---
+
+# Privacy Policy — Sipora: Water Reminder
+
+**Last updated:** June 2026
+
+## 1. Overview
+
+Sipora: Water Reminder ("the app") is designed to help you track your daily water intake. This privacy policy explains what data the app collects and how it is handled.
+
+## 2. Data Collected
+
+### Data Stored Locally (Never Sent to a Server)
+The following data is stored **only on your device** and is never transmitted to any server:
+
+- Water consumption history (date and amount)
+- Daily water goal
+- Username
+- Personal information (age, height, weight, gender, activity level)
+- Sleep/wake times
+- Notification preferences
+- Theme and appearance settings
+- Earned achievements
+
+### Data Sent to Third-Party Services
+
+**OpenWeatherMap API:** To provide weather-based water recommendations, only the city name is sent to OpenWeatherMap servers — and only when you select a city. No personal information is transmitted. OpenWeatherMap privacy policy: https://openweathermap.org/privacy-policy
+
+## 3. Location Permission
+
+Location permission is **optional** and is used solely to detect your city automatically. If you decline, you can select your city manually. Location data is processed on your device and is never stored or shared with third parties.
+
+## 4. Notification Permission
+
+Notification permission is used to send water drinking reminders. Notifications work entirely on your device and do not require a server connection.
+
+## 5. Data Security
+
+All app data is stored in your device's local storage (AsyncStorage). The only external data transfer is the weather query based on city name, which is performed over HTTPS.
+
+## 6. Children's Privacy
+
+This app is not directed at children under the age of 13. We do not knowingly collect data from children under 13.
+
+## 7. Changes
+
+We may update this policy from time to time. For significant changes, a notification will be shown within the app.
+
+## 8. Contact
+
+For any questions: **ahmetsametyilmaz53@gmail.com**
