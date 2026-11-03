@@ -1,6 +1,6 @@
 # Gizlilik Politikası — Sipora: Su Hatırlatıcı
 
-**Son güncelleme:** 17 Temmuz 2026
+**Son güncelleme:** 3 Kasım 2026
 
 ## 1. Genel Bakış
 
@@ -12,7 +12,7 @@ Sipora: Su Hatırlatıcı ("uygulama"), günlük su tüketiminizi takip etmenize
 - Girdiğiniz tüm veriler **yalnızca kendi cihazınızda**, yerel depolama alanında (AsyncStorage) tutulur.
 - Uygulamanın kendi sunucusu yoktur; geliştirici verilerinize hiçbir şekilde erişemez.
 - Tek dış bağlantı, hava durumuna dayalı su önerisi için isteğe bağlı olarak kullanılan OpenWeatherMap sorgusudur.
-- Uygulama, Google AdMob aracılığıyla reklam gösterir (banner ve isteğe bağlı ödüllü reklam); bu SDK'nın hangi verileri işlediği aşağıda 4. bölümde ayrıntılı açıklanmıştır. Ayrıca çökme (crash) raporlama servisi kullanılmaz.
+- Uygulama, Google AdMob aracılığıyla reklam gösterir (banner, geçiş ve isteğe bağlı ödüllü reklam); bu SDK'nın hangi verileri işlediği aşağıda 4. bölümde ayrıntılı açıklanmıştır. Ayrıca çökme (crash) raporlama servisi kullanılmaz.
 - Konum izni istenmez; şehir bilgisi yalnızca elle seçtiğiniz takdirde kullanılır.
 - Geçmiş ekranındaki isteğe bağlı PDF rapor özelliğini kullanırsanız, rapor cihazınızda oluşturulur ve yalnızca sizin seçtiğiniz uygulama/kişiyle (ör. e-posta, mesajlaşma) paylaşılır; geliştiriciye veya başka bir sunucuya ulaşmaz.
 - Ayarlar ekranındaki "Tüm Verileri Sil" seçeneğiyle tüm verilerinizi tek dokunuşla kalıcı olarak silebilirsiniz.
@@ -30,6 +30,7 @@ Aşağıdaki bilgiler yalnızca cihazınızda tutulur ve hiçbir sunucuya gönde
 - **Uygulama ayarları:** tema (koyu/açık), dil, ölçü birimi (metrik/emperyal), bildirim sıklığı
 - **Bildirim tercihleri ve yerel istatistikler:** hangi bildirimlerin gönderildiği/tıklandığı bilgisi, yalnızca size en uygun hatırlatma saatlerini öğrenmek amacıyla cihazınızda tutulur; hiçbir şekilde dışarı aktarılmaz
 - **Onboarding/kurulum durumu:** ilk kurulumu tamamlayıp tamamlamadığınız bilgisi
+- **Bildirim teslim kayıtları:** hatırlatmaların güvenilir çalıştığını doğrulamak için hangi hatırlatmanın ne zaman planlandığı/gösterildiği gibi kişisel içerik barındırmayan teknik kayıtlar; yalnızca cihazınızda tutulur ve hiçbir yere gönderilmez
 
 Bu veriler uygulamayı silmeniz veya Ayarlar > "Tüm Verileri Sil" seçeneğini kullanmanız durumunda cihazınızdan tamamen kaldırılır.
 
@@ -37,7 +38,11 @@ Bu veriler uygulamayı silmeniz veya Ayarlar > "Tüm Verileri Sil" seçeneğini 
 
 **OpenWeatherMap API:** Hava durumuna göre su tüketim önerisi sunabilmek için, yalnızca kurulum sırasında veya profil ekranında **siz bir şehir seçtiğinizde**, seçtiğiniz şehir ve ülke adı OpenWeatherMap sunucularına gönderilir. İsim, konum koordinatı veya başka herhangi bir kişisel veri bu istekle birlikte gönderilmez. Şehir seçmezseniz bu istek hiç yapılmaz. OpenWeatherMap'in gizlilik politikası: https://openweathermap.org/privacy-policy
 
-**Google AdMob:** Uygulama, gelirini reklamlarla sağlamak için Google'ın AdMob reklam ağını kullanır (ana ekranın altında bir banner reklam ve isteğe bağlı olarak izlediğinizde bonus puan kazandıran bir ödüllü reklam). AdMob, reklamları göstermek ve ölçmek için reklam kimliği (advertising ID) gibi cihaz tanımlayıcılarını ve genel cihaz/uygulama kullanım bilgilerini işleyebilir. AB/İngiltere/İsviçre bölgesindeki kullanıcılara, reklam SDK'sı başlatılmadan önce Google'ın onaylı bir Kullanıcı Mesajlaşma Platformu (UMP) aracılığıyla bir onay (consent) formu gösterilir; onay vermek zorunlu değildir ve tercihiniz istediğiniz zaman değiştirilebilir. AdMob'un gizlilik politikası: https://policies.google.com/privacy
+**Google AdMob:** Uygulama, gelirini reklamlarla sağlamak için Google'ın AdMob reklam ağını kullanır (ana ekranın altında bir banner reklam, bazı ekran geçişlerinde tam ekran geçiş reklamı ve isteğe bağlı olarak izlediğinizde bonus puan kazandıran bir ödüllü reklam). AdMob, reklamları göstermek ve ölçmek için reklam kimliği (advertising ID) gibi cihaz tanımlayıcılarını ve genel cihaz/uygulama kullanım bilgilerini işleyebilir. AB/İngiltere/İsviçre bölgesindeki kullanıcılara, reklam SDK'sı başlatılmadan önce Google'ın onaylı bir Kullanıcı Mesajlaşma Platformu (UMP) aracılığıyla bir onay (consent) formu gösterilir; onay vermek zorunlu değildir. ABD'nin bazı eyaletlerindeki kullanıcılara, yürürlükteki eyalet gizlilik yasaları gereğince kişisel bilgilerinin reklam amacıyla satışını/paylaşımını reddetme seçeneği sunulur. Bu mesajların gösterildiği bölgelerde tercihinizi istediğiniz zaman uygulamadaki Ayarlar > "Reklam Gizlilik Seçenekleri" bölümünden değiştirebilirsiniz.
+
+**iOS'ta izleme izni (App Tracking Transparency):** iOS'ta reklam kimliğine (IDFA) yalnızca sistemin gösterdiği izleme izni penceresinde izin verirseniz erişilir. İzin vermezseniz reklamlar kişiselleştirilmeden gösterilir ve uygulamanın tüm özellikleri aynen çalışır. Bu tercihi istediğiniz zaman iPhone'unuzun Ayarlar > Gizlilik ve Güvenlik > İzleme bölümünden değiştirebilirsiniz.
+
+AdMob'un gizlilik politikası: https://policies.google.com/privacy
 
 Bunun dışında uygulama **başka hiçbir sunucuya veri göndermez**; analitik servisi (ör. Google Analytics, Firebase Analytics) veya çökme raporlama servisi (ör. Sentry, Crashlytics) entegre edilmemiştir.
 
@@ -91,7 +96,7 @@ Gizlilik politikasıyla ilgili sorularınız için: **info@velnexalabs.com**
 
 # Privacy Policy — Sipora: Water Reminder
 
-**Last updated:** July 17, 2026
+**Last updated:** November 3, 2026
 
 ## 1. Overview
 
@@ -103,7 +108,7 @@ Sipora: Water Reminder ("the app") helps you track your daily water intake and r
 - Everything you enter is stored **only on your own device**, in local storage (AsyncStorage).
 - The app has no backend server of its own; the developer never has access to your data.
 - The only outside connection is an optional OpenWeatherMap query used for weather-based water recommendations.
-- The app shows ads through Google AdMob (a banner ad and an optional rewarded ad); what data this SDK processes is detailed in Section 4 below. No crash-reporting service is used.
+- The app shows ads through Google AdMob (banner, interstitial and optional rewarded ads); what data this SDK processes is detailed in Section 4 below. No crash-reporting service is used.
 - Location permission is never requested; city information is only used if you select it manually.
 - If you use the optional PDF report feature on the History screen, the report is generated on your device and shared only with the app/contact **you** choose (e.g. email, messaging); it never reaches the developer or any server.
 - You can permanently erase all your data at any time with the "Delete All Data" option in Settings.
@@ -121,6 +126,7 @@ The following information is stored only on your device and is never sent to any
 - **App settings:** theme (dark/light), language, unit system (metric/imperial), notification frequency
 - **Notification preferences and local statistics:** which reminders were sent/tapped, kept on-device solely to learn the reminder times that work best for you; this is never exported anywhere
 - **Onboarding/setup status:** whether you've completed the initial setup
+- **Notification delivery records:** technical records with no personal content (such as when each reminder was scheduled or shown), used only to verify that reminders work reliably; kept on your device and never sent anywhere
 
 This data is completely removed from your device if you uninstall the app or use Settings > "Delete All Data."
 
@@ -128,7 +134,11 @@ This data is completely removed from your device if you uninstall the app or use
 
 **OpenWeatherMap API:** To provide weather-based water recommendations, only when **you select a city** — during onboarding or on the Profile screen — is the chosen city and country name sent to OpenWeatherMap's servers. No name, GPS coordinates, or any other personal data is sent with this request. If you don't select a city, this request is never made. OpenWeatherMap's privacy policy: https://openweathermap.org/privacy-policy
 
-**Google AdMob:** The app uses Google's AdMob ad network to generate revenue (a banner ad at the bottom of the home screen, and an optional rewarded ad that grants bonus points when watched). AdMob may process device identifiers such as the advertising ID, along with general device/app usage information, to serve and measure ads. Users in the EEA/UK/Switzerland are shown a consent form through Google's certified User Messaging Platform (UMP) before the ad SDK is initialized; consenting is not mandatory and your choice can be changed at any time. AdMob's privacy policy: https://policies.google.com/privacy
+**Google AdMob:** The app uses Google's AdMob ad network to generate revenue (a banner ad at the bottom of the home screen, full-screen interstitial ads at some screen transitions, and an optional rewarded ad that grants bonus points when watched). AdMob may process device identifiers such as the advertising ID, along with general device/app usage information, to serve and measure ads. Users in the EEA/UK/Switzerland are shown a consent form through Google's certified User Messaging Platform (UMP) before the ad SDK is initialized; consenting is not mandatory. Users in certain U.S. states are offered the option to opt out of the sale/sharing of their personal information for advertising, as required by applicable state privacy laws. In regions where these messages are shown, you can change your choice at any time in the app under Settings > "Ad Privacy Options".
+
+**Tracking permission on iOS (App Tracking Transparency):** On iOS, the advertising identifier (IDFA) is accessed only if you allow it in the system tracking prompt. If you decline, ads are shown without personalization and every feature of the app keeps working. You can change this at any time in your iPhone's Settings > Privacy & Security > Tracking.
+
+AdMob's privacy policy: https://policies.google.com/privacy
 
 Aside from this, the app **sends no data to any other server**: no analytics service (e.g. Google Analytics, Firebase Analytics) and no crash-reporting service (e.g. Sentry, Crashlytics) is integrated.
 
